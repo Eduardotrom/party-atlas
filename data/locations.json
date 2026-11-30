@@ -94,5 +94,17 @@
     "imageAlt": "Una hacienda señorial de muros encalados donde el Comodoro ejerce su mando",
     "lore": "Una hacienda señorial de patios amplios bajo el mando del comodoro Kolyn De Trauz, retirado del mar. Su mesa nunca se levanta vacía y sus órdenes no admiten réplica: quien entra a su dominio, brinda y obedece.",
     "tags": ["hacienda", "banquete", "mando", "mar"]
+  },
+  {
+    "id": "barro",
+    "nickname": "B.A.R.R.O.",
+    "realName": "Bar Anfibio de Recreación, Relajación y Ocio",
+    "address": "Calle Campanitas #18, Col. Granjas Navidad, 05219, Ciudad de México",
+    "coordinates": { "lat": 19.370941, "lng": -99.287366 },
+    "category": "pantano",
+    "image": "images/barro.svg",
+    "imageAlt": "Una taberna de barro y juncos anegada en el lodo, con anfibios croando entre las mesas",
+    "lore": "Un antro de tablas verdes y tragos experimentales, gobernado por la tritona Acacia Wildhoney y su humor seco. Sus mezclas son precisas, elegantes y, en dosis altas, ligeramente explosivas. Entra a ocio y sal, si puedes, con las ancas enteras.",
+    "tags": ["bar", "ocio", "anfibios", "pantano"]
   }
 ]
